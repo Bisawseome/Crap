@@ -1,0 +1,17 @@
+# Ideas not built yet
+- [ ] Resizing Ray with charge meter, Size Darts
+- [ ] Shrink Berries, Giant Mushrooms (with size hiccups), Scale Altar
+- [ ] Ride chickens, bees and frogs; leaf glider
+- [ ] Ant colonies with queen boss
+- [ ] Tiny dangers: cats, spiders, rain; food lasts longer
+- [ ] Giant powers: pull up trees, lava bucket scoop, faster hunger
+- [ ] Panicking villagers, golem teams
+- [ ] Dollhouse Block, Titan Dimension
+- [ ] Giant vs tiny team mode with resizing crystal
+- [ ] Switch-size puzzle dungeons
+- [ ] Pocket Jar, Stretch Boots, Wide Belts
+- [ ] Size Thief enderman, Matryoshka Slime, tiny villager town
+- [ ] Giant pumpkin houses, tiny wheat
+- [ ] Tiny hide-and-seek
+- [ ] Growth Spores, Shrinking Trap, pocket pets, Size Curse
+- [ ] King of the Table: slower as you grow
